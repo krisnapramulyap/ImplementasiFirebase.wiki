@@ -108,8 +108,12 @@ File save game akan disimpan di Storage Firebase, karena lebih mudah implementas
 ![](https://firebasestorage.googleapis.com/v0/b/dilo-incremental-games.appspot.com/o/Gambar%20TDD%2FClass%20Diagram.png?alt=media&token=ffac997a-f2fa-4197-8bf9-9ee11114204a)
 ### 4.2. Activity Diagram
 ![](https://firebasestorage.googleapis.com/v0/b/dilo-incremental-games.appspot.com/o/Gambar%20TDD%2FACTIVITY%20DIAGRAM%202.png?alt=media&token=46f86f82-abaf-4011-be5f-d7c9d0da1c81)
-## 5. Administrative Data
-### 5.1. Firebase
-
+## *5. Administrative Data*
+### *5.1 Firebase*
+*Item|Value|Note*
+:-----:|:-----:|:-----:
+Google Firebase Account|krisnapramulya@gmail.com|Akun Gmail
+Username|incrementalfirebase (Not Real)|Username Firebase
+Password|Incrementalfirebase12 (Not Real)|PasswordFirebase
 ## 5. Other Notes
 Dokumen ini dibuat dan digunakan untuk menyelesaikan tugas Dilo Game Academy
