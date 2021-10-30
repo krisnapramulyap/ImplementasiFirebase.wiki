@@ -107,7 +107,7 @@ File save game akan disimpan di Storage Firebase, karena lebih mudah implementas
 ### 4.1. Class Diagram
 ![](https://firebasestorage.googleapis.com/v0/b/dilo-incremental-games.appspot.com/o/Gambar%20TDD%2FClass%20Diagram.png?alt=media&token=ffac997a-f2fa-4197-8bf9-9ee11114204a)
 ### 4.2. Activity Diagram
-![](https://firebasestorage.googleapis.com/v0/b/dilo-incremental-games.appspot.com/o/Gambar%20TDD%2FActivity%20Diagram.png?alt=media&token=a49c8606-9a29-494c-b5ab-190eab8a5f85)
+![](https://firebasestorage.googleapis.com/v0/b/dilo-incremental-games.appspot.com/o/Gambar%20TDD%2FACTIVITY%20DIAGRAM%202.png?alt=media&token=46f86f82-abaf-4011-be5f-d7c9d0da1c81)
 ## 5. Administrative Data
 ### 5.1. Firebase
 
