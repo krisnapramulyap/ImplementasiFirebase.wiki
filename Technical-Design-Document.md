@@ -115,5 +115,5 @@ File save game akan disimpan di Storage Firebase, karena lebih mudah implementas
 Google Firebase Account|krisnapramulya@gmail.com|Akun Gmail
 Username|incrementalfirebase (Not Real)|Username Firebase
 Password|Incrementalfirebase12 (Not Real)|PasswordFirebase
-## 5. Other Notes
+## 6. Other Notes
 Dokumen ini dibuat dan digunakan untuk menyelesaikan tugas Dilo Game Academy
